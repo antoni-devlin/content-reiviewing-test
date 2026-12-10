@@ -35,13 +35,13 @@ Find out how you can object to deductions by reading the ‘Other debts you owe 
 While paying off debt to your gas, electricity or water supplier, you can have extra money deducted from your benefits to pay your ongoing bills.
 
 ## Paying gas and electricity bills (Fuel Direct)
-Contact your supplier to set up deductions for your ongoing bills. They’ll need your consent to request this for you. You can give consent on the phone. It does not need to be in writing.
+Contact your supplier immediately to set up deductions for your ongoing bills. They’ll need your consent to request this for you. You can give consent on the phone. It does not need to be in writing.
 
 Agree an amount with them that covers the cost of the energy you use.
 
 You can stop deductions for ongoing bills at any time. Contact the office that pays your benefit to request this. If you choose to stop making gas and electricity payments, contact your energy supplier to arrange a different way to pay.
 
-If you want to change the amount you pay, contact your supplier.
+If you want to change the amount you pay, contact your supplier. You cannot change the amount you pay by contacting the benefits office.
 
 If you owe money but cannot afford more deductions to your benefits, your supplier can tell you what help is available for people on low incomes. They may be able to arrange a different way for you to pay.
 
